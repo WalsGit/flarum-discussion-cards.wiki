@@ -1,9 +1,9 @@
 As of version 1.4.0 a few CLI commands have been added to the extension.
 
 ## List of all available commands
-* [discussion-cards:migrate-images](https://github.com/WalsGit/flarum-discussion-cards/wiki/CLI-Commands/_edit#discussion-cardspurge-images) (^1.4.0)
-* [discussion-cards:purge-images](https://github.com/WalsGit/flarum-discussion-cards/wiki/CLI-Commands/_edit#discussion-cardspurge-images) (^1.4.0)
-* [discussion-cards:regenerate-images](https://github.com/WalsGit/flarum-discussion-cards/wiki/CLI-Commands/_edit#discussion-cardsregenerate-images) (^1.4.0)
+* [discussion-cards:migrate-images](https://github.com/WalsGit/flarum-discussion-cards/wiki/CLI-Commands#discussion-cardspurge-images) (^1.4.0)
+* [discussion-cards:purge-images](https://github.com/WalsGit/flarum-discussion-cards/wiki/CLI-Commands#discussion-cardspurge-images) (^1.4.0)
+* [discussion-cards:regenerate-images](https://github.com/WalsGit/flarum-discussion-cards/wiki/CLI-Commands#discussion-cardsregenerate-images) (^1.4.0)
 
 ## General usage
 In your Flarum instance folder, type: `php flarum discussion-cards:COMMAND` (followed by options if applicable)
