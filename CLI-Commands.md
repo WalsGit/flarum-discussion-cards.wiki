@@ -29,7 +29,7 @@ _This command has no options_.
 ### discussion-cards:purge-images
 As of version 1.4.0, this command enables you to delete non-used (orphan) card images or delete all of them. Note that _default images_ (general & tag) will _never_ be deleted by this command (for that, you'll need to remove them manually and individually in their respective settings).
 
-To delete all orphan card images (not in db anymore) run `discussion-cards:purge-images`
+To delete all orphan card images (not in db anymore) run `php flarum discussion-cards:purge-images`
 
 #### List of :purge-images options
 ```
@@ -64,7 +64,7 @@ will show you which files will be deleted without doing anything.
 ### discussion-cards:regenerate-images
 As of version 1.4.0, this command enables you to (re-)analyse (resolve) discussions' first posts and (re-)generate their card images.
 
-To (re)generate the card images of the 20 latest discussions (default) run `discussion-cards:regenerate-images`
+To (re)generate the card images of the 20 latest discussions (default) run `php flarum discussion-cards:regenerate-images`
 
 #### List of :regenerate-images options
 ```
