@@ -105,7 +105,7 @@ To (re)generate card images of **ALL** the discussions run:
 ```
 php flarum discussion-cards:regenerate-images -a
 ```
-or you could use the long form `php flarum discussion-cards:regenerate-images --all`. To change the default batch size of a 100 discussions processed at a time (for big forums) add the `-b` or `-batch-size` option followed by you custom number. For example, if you want your batches to be set to 25 discussions processed at a time, run `php flarum discussion-cards:regenerate-images --all -b 25`. Note that any other option present, other than _dry run_, _batch size_, or _without_, will be ignored.
+or you could use the long form `php flarum discussion-cards:regenerate-images --all`. To change the default batch size of a 100 discussions processed at a time (for big forums) add the `-b` or `--batch-size` option followed by you custom number. For example, if you want your batches to be set to 25 discussions processed at a time, run `php flarum discussion-cards:regenerate-images --all -b 25`. Note that any other option present, other than _dry run_, _batch size_, or _without_, will be ignored.
 
 To (re)generate card images for the **specific discussions** with the id 12 and 137 run:
 ```
@@ -146,3 +146,25 @@ _However_ if you run:
 php flarum discussion-cards:regenerate-images -t 8 -p 15 --discussion 125,99 -a --tag 4 -b 50
 ```
 Since there's now the `-a` (or --all) option in the mix, everything else, except for `-b 50` will be ignored and the command will run as if you typed `php flarum discussion-cards:regenerate-images -a -b 50`.
+
+##### The without option
+If you want to only process and generate image for discussions without a card image, you can add the `-w` or `--without` option.
+If used alone like this:
+```
+php flarum discussion-cards:regenerate-images --without
+```
+it will only process the discussions without a card image in the 20 latest discussions (default). If you combine it with other options, it will filter out the discussions with images and only process those without. For example, the following command:
+```
+php flarum discussion-cards:regenerate-images -t 50 -w
+```
+will only process and generate images for the discussions without card images in the top 50 discussions.
+You could also limit the number of discussions without images to process. For example, the following command:
+```
+php flarum discussion-cards:regenerate-images --oldest 30 --without 5
+```
+will only process the first 5 discussions without card images it finds within the 30 oldest discussions.
+Finally you can combine it with the `--all` option to generate images for all remaining discussions without a card images with the following command:
+```
+php flarum discussion-cards:regenerate-images --all --without
+```
+or its short form `php flarum discussion-cards:regenerate-images -a -w`
