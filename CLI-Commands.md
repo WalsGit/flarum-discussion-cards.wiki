@@ -72,7 +72,7 @@ To (re)generate the card images of the 20 latest discussions (default) run `php 
 -t | --top [number of discussions (optional, default is 20)]
 -N | --newest [number of discussions (optional, default is 20)]
 -o | --oldest [number of discussions (optional, default is 20)]
--a | --all _(all other options except --dry-run, --batch-size/-b, or --without/-w will be ignored)
+-a | --all (all other options except --dry-run, --batch-size/-b, or --without/-w will be ignored)
 -d | --discussion [discussion.id]
 -tag [tag.id OR tag.slug]
 -b | --batch-size [number of discussions (optional, default is 100)]
@@ -105,7 +105,7 @@ To (re)generate card images of **ALL** the discussions run:
 ```
 php flarum discussion-cards:regenerate-images -a
 ```
-or you could use the long form `php flarum discussion-cards:regenerate-images --all`. To change the default batch size of a 100 discussions processed at a time (for big forums) add the `-b` or `-batch-size` option followed by you custom number. For example, if you want your batches to be set to 25 discussions processed at a time, run `php flarum discussion-cards:regenerate-images --all -b 25`. Note that any other option present (other than run_ or _batch size_) will be ignored.
+or you could use the long form `php flarum discussion-cards:regenerate-images --all`. To change the default batch size of a 100 discussions processed at a time (for big forums) add the `-b` or `-batch-size` option followed by you custom number. For example, if you want your batches to be set to 25 discussions processed at a time, run `php flarum discussion-cards:regenerate-images --all -b 25`. Note that any other option present, other than _dry run_, _batch size_, or _without_, will be ignored.
 
 To (re)generate card images for the **specific discussions** with the id 12 and 137 run:
 ```
