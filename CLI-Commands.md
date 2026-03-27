@@ -72,10 +72,11 @@ To (re)generate the card images of the 20 latest discussions (default) run `php 
 -t | --top [number of discussions (optional, default is 20)]
 -N | --newest [number of discussions (optional, default is 20)]
 -o | --oldest [number of discussions (optional, default is 20)]
--a | --all _(all other options except --dry-run will be ignored)
+-a | --all _(all other options except --dry-run, --batch-size/-b, or --without/-w will be ignored)
 -d | --discussion [discussion.id]
 -tag [tag.id OR tag.slug]
 -b | --batch-size [number of discussions (optional, default is 100)]
+-w | --without [number of discussions without images to process]
 --dry-run
 # Options for 3rd-party extension support
 -p | --popular [number of discussions (optional, default is 20)]
