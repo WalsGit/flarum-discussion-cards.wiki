@@ -4,7 +4,7 @@ When you update **Discussion Cards** from a version older than `1.4.0`, existing
 
 _That is the default fallback for discussions without a discussion card image set._
 
-Since version `1.4.0`, the way images are resolved and where they are stored changed completely so a few manual steps are needed to "restore" a proper look to you forum. **If you updated from a later version (and already did that the following before) there's no need to do it again, you're good to go.**
+Since version `1.4.0`, the way images are resolved and where they are stored changed completely so a few manual steps are needed to "restore" a proper look to you forum. **If you updated from a later version (and already did the following before) there's no need to do it again, you're good to go.**
 
 _Note that you can skip step 1 if you hadn't uploaded general default image or any tag default image with previous versions_
 
